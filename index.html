@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مسبح تافزا</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h1>مسبح تافزا</h1>
+        <nav>
+            <a href="#gallery">المعرض</a>
+            <a href="#services">الخدمات</a>
+            <a href="#booking">الحجز</a>
+            <a href="#location">الموقع</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="overlay">
+            <h1>مرحبًا بكم في مسبحنا</h1>
+        </div>
+        <video src="video.mp4" autoplay muted loop playsinline poster="fallback.jpg"></video>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <h2>معرض الصور</h2>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="images/pool1.jpg" alt="مسبح 1" /></div>
+                <div class="swiper-slide"><img src="images/pool2.jpg" alt="مسبح 2" /></div>
+                <div class="swiper-slide"><img src="images/pool3.jpg" alt="مسبح 3" /></div>
+                <div class="swiper-slide"><img src="images/pool4.jpg" alt="مسبح 4" /></div>
+                <div class="swiper-slide"><img src="images/pool5.jpg" alt="مسبح 5" /></div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>الخدمات</h2>
+        <ul>
+            <ul>
+                <li><i class="fas fa-swimmer"></i> مسبح عائلي نظيف وآمن</li>
+                <li><i class="fas fa-utensils"></i> مطبخ مجهز</li>
+                <li><i class="fas fa-parking"></i> مواقف سيارات مجانية</li>
+                <li><i class="fas fa-glass-cheers"></i> تأجير المسبح للحفلات والمناسبات الخاصة</li>
+                <li><i class="fas fa-spray-can-sparkles"></i> نظافة وتعقيم يومي للمرافق</li>
+                <li><i class="fas fa-fire"></i> مرافق للشواء</li>
+            </ul>
+        </ul>
+    </section>
+
+    <section class="booking" id="booking">
+        <h2>احجز الآن</h2>
+        <div class="form-container">
+            <form onsubmit="sendToWhatsApp(event)">
+                <input type="text" id="full-name" placeholder="الاسم الكامل" required />
+                <input type="tel" id="phone" placeholder="رقم الهاتف" required />
+                <input type="date" id="date" required />
+                <button type="submit">أرسل عبر واتساب</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>موقعنا</h2>
+        <iframe src="//www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3315.2822819321324!2d4.0852008!3d35.2477504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzXCsDE0JzUxLjkiTiA0wrAwNScwNy43IkU!5e0!3m2!1sar!2sdz!4v1713456789012" allowfullscreen></iframe>
+    </section>
+
+    <footer>
+        <p>للاستفسار: <a href="tel:+213779959640">0779959640</a></p>
+        <p>© 2025 RYU NOUR - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        window.addEventListener('load', function() {
+            const swiper = new Swiper('.swiper', {
+                loop: true,
+                autoplay: {
+                    delay: 2500
+                },
+                spaceBetween: 20,
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+            });
+        });
+    </script>
+
+</body>
+
+</html>
